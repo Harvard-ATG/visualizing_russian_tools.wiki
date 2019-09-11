@@ -1,12 +1,10 @@
-- [Lemmatization](#lemmatization)
-  * [Lemmatize word](#lemmatize-word)
-  * [Lemmatize text](#lemmatize-text)
-- [Parsing](#parsing)
-  * [Parse text and generate HTML](#parse-text-and-generate-html)
+- [GET /api/lemmatize](#get--api-lemmatize)
+- [POST /api/lemmatize](#post--api-lemmatize)
+- [POST /api/parsetext](#post--api-parsetext)
 
-# Lemmatization
+## GET /api/lemmatize
 
-## Lemmatize word
+Used to lemmatize a single word.
 
 HTTP Request:
 
@@ -42,7 +40,9 @@ HTTP Response (200 OK):
 }
 ```
 
-## Lemmatize text
+## POST /api/lemmatize
+
+Used to lemmatize text.
 
 HTTP Request: 
 
@@ -473,9 +473,9 @@ HTTP Response (200 OK):
 }
 ```
 
-# Parsing
+## POST /api/parsetext
 
-## Parse text and generate HTML
+Used to lemmatize a text and optionally render HTML showing the difficulty levels of words in the text.
 
 HTTP Request:
 
