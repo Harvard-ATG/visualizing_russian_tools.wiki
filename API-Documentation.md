@@ -1,6 +1,10 @@
+# Overview
+
 - [GET /api/lemmatize](#get--api-lemmatize)
 - [POST /api/lemmatize](#post--api-lemmatize)
 - [POST /api/parsetext](#post--api-parsetext)
+
+No API key is required to use these endpoints.
 
 ## GET /api/lemmatize
 
